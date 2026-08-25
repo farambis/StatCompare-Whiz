@@ -1,3 +1,5 @@
+
+
 # StatCompare Whiz
 
 This R application calculates effect sizes using the shiny package.
@@ -24,7 +26,7 @@ library(shiny); runApp('app.R')
 ```
 
 ## Context 
-Context and usage of the application is described on the Homepage, which can be seen [here](https://marton-l-gy.shinyapps.io/StatCompare-Whiz/) or on the 'Home Page section' after you started the application.
+Context and usage of the application are described on the Homepage, which can be seen [here](https://marton-l-gy.shinyapps.io/StatCompare-Whiz/) or on the 'Home Page section' after you started the application.
 
 ## Contributors
 
@@ -34,4 +36,3 @@ Victor Webersberger and Marton Laszlo Gyimesi contributed equally to the concept
 ## Feedback and Support
 
 If you have any feedback or encounter any issues with this application, please open an issue on our [Github repository](https://github.com/farambis/StatCompare-Whiz/issues).
-
